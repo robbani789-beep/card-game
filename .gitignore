@@ -1,0 +1,9 @@
+node_modules/
+client/dist/
+client/android/
+server/dist/
+shared/dist/
+.env
+data/
+*.sqlite
+.DS_Store

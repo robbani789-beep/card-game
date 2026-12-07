@@ -1,0 +1,10 @@
+services:
+  game:
+    build: .
+    ports: ["3001:3001"]
+    environment:
+      PORT: 3001
+      DATABASE_PATH: /data/29.sqlite
+    volumes: ["game-data:/data"]
+volumes:
+  game-data:
